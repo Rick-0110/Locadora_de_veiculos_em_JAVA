@@ -10,6 +10,9 @@ public class Main {
         int opcao;
 
         do {
+            System.out.println("==========================================================");
+            System.out.println("===================Sistema de locadora====================");
+            System.out.println("==========================================================");
             System.out.println("1-Cadastrar veiculo");
             System.out.println("2-Listar veiculos");
             System.out.println("3-Calcular aluguel");
